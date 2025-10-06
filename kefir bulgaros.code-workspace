@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../kefir bulgaros"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "flores-amarillas--main"
+	}
+}
